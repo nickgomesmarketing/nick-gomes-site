@@ -268,3 +268,20 @@
   }, true);
   if (!window.ngConsent) setTimeout(show, 1200);
 })();
+
+/* ---------- vídeo do tiro (Combat Rush): toca do começo sempre que o card aparece na tela ---------- */
+(function () {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  [].forEach.call(document.querySelectorAll('video.shot'), function (v) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) {
+          if (v.preload === 'none') { v.preload = 'auto'; }
+          try { v.currentTime = 0; } catch (x) {}
+          var p = v.play(); if (p && p.then) p.then(function () { v.classList.add('on'); }, function () {});
+        } else { v.pause(); }
+      });
+    }, { threshold: 0.35 });
+    io.observe(v);
+  });
+})();

@@ -822,3 +822,11 @@ html.lenis,html.lenis body{height:auto}
 @keyframes missao-sweep{0%{left:-70%}33%,100%{left:130%}}
 @keyframes missao-glow{0%,40%,100%{border-color:rgba(255,255,255,.11);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 22px 44px rgba(0,0,0,.32)}15%{border-color:rgba(255,61,139,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 0 0 1px rgba(255,61,139,.25),0 24px 60px rgba(255,61,139,.18)}}
 @media (prefers-reduced-motion:reduce){.fold-missao .card,.fold-missao .card::after{animation:none}}
+
+/* Combat Rush: vídeo do tiro saindo da arma por cima do print */
+.frame{position:relative}
+.frame .shot{position:absolute;left:0;right:0;bottom:0;width:100%;aspect-ratio:2/1;height:auto;object-fit:cover;object-position:top;display:block;opacity:0;transition:opacity .3s}
+.frame .shot.on{opacity:1}
+.frame .scan{z-index:2}
+.site.tech:hover .frame .shot{transform:scale(1.04);transition:opacity .3s,transform .8s cubic-bezier(.2,.7,.2,1)}
+@media (prefers-reduced-motion:reduce){.frame .shot{display:none}}
