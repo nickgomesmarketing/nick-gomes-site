@@ -2,12 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.nickgomes.com/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://www.nickgomes.com/assets/img/projeto-lazer-combat-rush.webp</image:loc></image:image>
     <image:image><image:loc>https://www.nickgomes.com/assets/img/projeto-imoveis-guilherme-azevedo.webp</image:loc></image:image>
     <image:image><image:loc>https://www.nickgomes.com/assets/img/projeto-servicos-perform.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.nickgomes.com/assets/img/projeto-automotivo-lider-do-oleo.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.nickgomes.com/quem-somos/</loc>
