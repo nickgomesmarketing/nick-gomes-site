@@ -24,6 +24,33 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.nickgomes.com/blog/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.nickgomes.com/blog/antes-de-anunciar-organize-a-casa/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://www.nickgomes.com/blog/antes-de-anunciar-organize-a-casa/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.nickgomes.com/blog/one-page-ou-site-institucional/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://www.nickgomes.com/blog/one-page-ou-site-institucional/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.nickgomes.com/blog/google-ads-ou-meta-ads/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://www.nickgomes.com/blog/google-ads-ou-meta-ads/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.nickgomes.com/politica-de-privacidade/</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>yearly</changefreq>

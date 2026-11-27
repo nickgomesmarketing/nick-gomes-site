@@ -1,0 +1,82 @@
+/* ---------- Blog: listagem e artigos (carrega depois do site.css) ---------- */
+.blog-hero{padding-top:clamp(70px,9vw,120px);padding-bottom:clamp(36px,4vw,56px)}
+.blog-hero h1{font-size:clamp(34px,4.8vw,62px);text-wrap:balance}
+.blog-hero .lead{max-width:640px;margin-inline:auto}
+.blog-hero .chip,.post-hero .chip{margin:0 auto 22px}
+
+/* filtros */
+.filtros{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0 auto clamp(30px,3.4vw,46px)}
+.filtros button{font:600 14px/1 var(--mont);color:#C9D6DF;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:11px 18px;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.filtros button:hover{border-color:rgba(127,169,207,.5);color:#fff}
+.filtros button[aria-pressed=true]{background:#7FA9CF;border-color:#7FA9CF;color:#06080C}
+
+/* grade de artigos */
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2vw,28px);max-width:1240px;margin:0 auto clamp(70px,9vw,120px)}
+.pc{display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.09);text-decoration:none;color:inherit;transition:transform .2s,border-color .2s,box-shadow .2s}
+.pc:hover{transform:translateY(-4px);border-color:rgba(127,169,207,.45);box-shadow:0 0 0 1px rgba(127,169,207,.2),0 30px 60px rgba(0,0,0,.4)}
+.pc[hidden]{display:none}
+.pc .tx{display:flex;flex-direction:column;flex:1;gap:0;margin-top:0;padding:24px 26px 26px}
+.pc .meta{font:600 12.5px/1.4 var(--mont);color:#8C99A5}
+.pc h2{font:800 clamp(20px,1.7vw,23px)/1.28 var(--mont);letter-spacing:-.015em;color:#fff;margin-top:8px;text-wrap:balance}
+.pc p{font-size:15.5px;line-height:1.6;color:#A9B6C1;margin-top:10px}
+.pc .mais{margin-top:auto;padding-top:18px;font:700 14.5px/1 var(--mont);color:#7FA9CF}
+.pc:hover .mais{color:#fff}
+
+/* capa gerada (sem foto): forma do pilar sobre grade de pontos */
+.capa{position:relative;aspect-ratio:16/8;overflow:hidden;background:linear-gradient(140deg,#15232F,#0A0E14 70%);border-bottom:1px solid rgba(255,255,255,.07)}
+.capa::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.13) 1.3px,transparent 1.6px);background-size:18px 18px;-webkit-mask-image:linear-gradient(100deg,transparent 25%,#000 85%);mask-image:linear-gradient(100deg,transparent 25%,#000 85%)}
+.capa::after{content:"";position:absolute;right:-30px;top:-30px;width:150px;height:150px;background:repeating-conic-gradient(rgba(242,245,247,.07) 0 25%,transparent 0 50%);background-size:50px 50px}
+.capa .f{position:absolute;right:18%;top:50%;width:34%;aspect-ratio:1;transform:translateY(-50%);background:linear-gradient(155deg,#A9C3D7,#7FA9CF 40%,#4B7293)}
+.capa .f i{position:absolute;left:30%;top:30%;width:40%;height:40%;background:#FF3D8B}
+.capa.c-marca .f{width:30%}
+.capa.c-presenca .f{width:28%;background:none;border:clamp(8px,1.1vw,14px) solid #7FA9CF;transform:translateY(-50%) rotate(45deg)}
+.capa.c-presenca .f i{left:32%;top:32%;width:36%;height:36%}
+.capa.c-performance .f{border-top-left-radius:50% 50%}
+.capa .k{position:absolute;left:24px;bottom:20px;font:800 clamp(22px,2.2vw,30px)/1 var(--mont);letter-spacing:-.02em;color:#fff}
+
+/* artigo */
+.post-hero{padding-top:clamp(56px,7vw,100px);padding-bottom:clamp(30px,3.6vw,48px)}
+.post-hero h1{font-size:clamp(30px,4.2vw,54px);max-width:17em;margin-inline:auto;text-wrap:balance}
+.migalha{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;font:600 13px/1 var(--mont);color:#8C99A5;margin-bottom:22px}
+.migalha a{color:#A9B6C1;text-decoration:none}
+.migalha a:hover{color:#fff}
+.post-meta{margin-top:22px;font:500 15px/1.5 var(--mont);color:#A9B6C1}
+.post-meta b{color:#fff;font-weight:700}
+.legal.post{margin-bottom:clamp(36px,4vw,56px);font-size:17.5px;line-height:1.8}
+.legal.post .intro{font-size:clamp(18px,1.5vw,20px);line-height:1.7;color:#DCE4EA}
+.legal.post h2{font-size:clamp(21px,1.9vw,26px);margin-top:44px}
+.legal.post ul{padding-left:22px}
+.legal.post li::marker{color:#7FA9CF}
+.resumo{margin:40px 0 30px;padding:26px 28px;border-radius:18px;background:rgba(127,169,207,.08);border:1px solid rgba(127,169,207,.3)}
+.resumo .rt{font:800 13px/1 var(--mont);letter-spacing:.12em;text-transform:uppercase;color:#7FA9CF}
+.resumo ul{margin-top:12px}
+.tbl{overflow-x:auto;margin:16px 0 6px;border-radius:14px;border:1px solid rgba(255,255,255,.1)}
+.tbl table{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.5;min-width:520px}
+.tbl th,.tbl td{text-align:left;padding:13px 16px;border-bottom:1px solid rgba(255,255,255,.08);vertical-align:top}
+.tbl th{font:700 14px var(--mont);color:#fff;background:rgba(255,255,255,.04)}
+.tbl td:first-child{color:#fff;font-weight:600}
+.tbl tr:last-child td{border-bottom:0}
+
+/* autor + compartilhar */
+.autor{max-width:780px;margin:0 auto 22px;display:flex;gap:20px;align-items:center;padding:22px 26px;border-radius:22px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.09)}
+.autor img{width:72px;height:72px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.autor p{font-size:15px;line-height:1.6;color:#A9B6C1}
+.autor p b{display:block;color:#fff;font:800 17px/1.3 var(--mont);margin-bottom:2px}
+.autor a{color:#7FA9CF}
+.share{max-width:780px;margin:0 auto clamp(50px,6vw,80px);display:flex;flex-wrap:wrap;gap:10px;align-items:center;font:600 14px var(--mont);color:#8C99A5}
+.share a,.share button{font:600 14px/1 var(--mont);color:#C9D6DF;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:11px 16px;text-decoration:none;cursor:pointer}
+.share a:hover,.share button:hover{color:#fff;border-color:rgba(127,169,207,.5)}
+
+/* leia também */
+.leia{max-width:1240px;margin:0 auto}
+.leia>.h{text-align:center;font-size:clamp(24px,2.6vw,34px);margin-bottom:clamp(24px,3vw,36px)}
+.leia .posts{grid-template-columns:repeat(2,minmax(0,1fr));max-width:900px;margin-bottom:clamp(30px,4vw,50px)}
+.blog-cta{margin-bottom:clamp(50px,6vw,90px)}
+
+@media (max-width:1000px){.posts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:680px){
+  .posts,.leia .posts{grid-template-columns:1fr}
+  .legal.post{font-size:16.5px;padding:24px 20px}
+  .autor{flex-direction:column;align-items:flex-start;text-align:left}
+  .resumo{padding:20px}
+}
