@@ -830,3 +830,5 @@ html.lenis,html.lenis body{height:auto}
 .frame .scan{z-index:2}
 .site.tech:hover .frame .shot{transform:scale(1.04);transition:opacity .3s,transform .8s cubic-bezier(.2,.7,.2,1)}
 @media (prefers-reduced-motion:reduce){.frame .shot{display:none}}
+.ver-todos{text-align:center;margin-top:clamp(28px,3.4vw,44px)}
+.ver-todos .ghost{width:auto}
