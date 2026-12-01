@@ -269,7 +269,7 @@
   if (!window.ngConsent) setTimeout(show, 1200);
 })();
 
-/* ---------- vídeo do tiro (Combat Rush): toca do começo sempre que o card aparece na tela ---------- */
+/* ---------- vídeos dos projetos (tiro do Combat Rush, raios da Perform): tocam do começo sempre que o card aparece na tela ---------- */
 (function () {
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
   [].forEach.call(document.querySelectorAll('video.shot'), function (v) {
