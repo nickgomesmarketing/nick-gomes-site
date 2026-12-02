@@ -832,3 +832,20 @@ html.lenis,html.lenis body{height:auto}
 @media (prefers-reduced-motion:reduce){.frame .shot{display:none}}
 .ver-todos{text-align:center;margin-top:clamp(28px,3.4vw,44px)}
 .ver-todos .ghost{width:auto}
+
+/* ---------- celular/tablet: versão leve (Android não dava conta de desenhar tudo e deixava buracos pretos na tela) ---------- */
+@media (max-width:900px),(pointer:coarse){
+  /* lâminas continuam subindo uma por cima da outra, mas sem encolher/escurecer (camadas gigantes na memória de vídeo) */
+  .fold{will-change:auto;transform:none!important}
+  .fold::after{display:none}
+  /* borda dos cards de projeto: brilho parado em vez de girando (a camada girando era maior que o card) */
+  .site.tech::before{animation:none;inset:0;border-radius:inherit;background:linear-gradient(135deg,rgba(255,61,139,.75),rgba(255,61,139,0) 38%,rgba(127,169,207,0) 62%,rgba(127,169,207,.75));opacity:.7}
+  /* scanner por cima dos prints: só as linhas finas, sem a faixa animada nem mistura de cores */
+  .scan{animation:none;mix-blend-mode:normal;background:repeating-linear-gradient(180deg,rgba(255,255,255,.03) 0 1px,transparent 1px 3px)}
+  .noar>.h{animation:none;background-position:50% 0}
+  .fold-missao .card{animation:none}
+  /* efeitos que redesenhavam a tela a cada quadro */
+  .fold{box-shadow:0 -10px 24px rgba(0,0,0,.45)}
+  .pilar::after,.cta::before{animation:none;opacity:0}
+  .cta h2 .red,.hero:not(.inner) h1.tw{animation:none}
+}

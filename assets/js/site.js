@@ -178,7 +178,9 @@
       gsap.ticker.lagSmoothing(0);
     }
     // a lâmina coberta recua, sobe e escurece acompanhando a rolagem (só transform/opacity)
-    folds.forEach(function (f, k) {
+    // no celular/tablet isso fica desligado: as lâminas são muito altas e o Android não dava conta (buracos pretos)
+    var lite = window.matchMedia('(max-width:900px),(pointer:coarse)').matches;
+    if (!lite) folds.forEach(function (f, k) {
       var nx = folds[k + 1]; if (!nx) return;
       gsap.fromTo(f, { '--p': 0 }, {
         '--p': 1, ease: 'none',
