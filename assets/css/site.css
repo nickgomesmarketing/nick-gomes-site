@@ -849,3 +849,6 @@ html.lenis,html.lenis body{height:auto}
   .pilar::after,.cta::before{animation:none;opacity:0}
   .cta h2 .red,.hero:not(.inner) h1.tw{animation:none}
 }
+
+/* prints dos projetos 100% nítidos: sem a camada de "scanner" por cima */
+.scan{display:none!important}
